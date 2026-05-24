@@ -30,6 +30,34 @@
 	src: url('./paper/cmunbi.ttf');
 }
 
+@font-face {
+	font-family: 'Computer Modern Typewriter';
+	font-style: normal;
+	font-weight: normal;
+	src: url('./paper/cmuntt.ttf');
+}
+
+@font-face {
+	font-family: 'Computer Modern Typewriter';
+	font-style: italic;
+	font-weight: normal;
+	src: url('./paper/cmunit.ttf');
+}
+
+@font-face {
+	font-family: 'Computer Modern Typewriter';
+	font-style: normal;
+	font-weight: bold;
+	src: url('./paper/cmuntb.ttf');
+}
+
+@font-face {
+	font-family: 'Computer Modern Typewriter';
+	font-style: italic;
+	font-weight: bold;
+	src: url('./paper/cmuntx.ttf');
+}
+
 * {
 	box-sizing: border-box;
 }
@@ -183,4 +211,11 @@ img {
 	h1+h2, h2+h3, h3+h4, h4+h5, h5+h6 {
 		page-break-before: avoid;
 	}
+}
+
+#write code,
+#write .md-fences,
+.sourceCode,
+.cm-s-typora-default {
+    font-family: 'Computer Modern Typewriter';
 }
